@@ -1,0 +1,8 @@
+{
+  "name": "OrangeHRM_TestAutomation_TestNG_Junit5",
+  "tests": 66,
+  "result": "66 / 66",
+  "passed": 66,
+  "skipped": 0,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
